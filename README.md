@@ -1,4 +1,4 @@
-# Pomodoro Timing
+# Pomodoro Timing — Windows Focus Timer, Notes & Habit Tracker
 
 Pomodoro Timing is a Windows desktop productivity app built with Electron. It
 runs locally, stays available from the system tray, and combines Pomodoro
@@ -153,3 +153,12 @@ Windows. Manual checks for Start-menu integration, audio, sleep and physical
 monitor/DPI combinations are listed in [docs/TESTING.md](docs/TESTING.md).
 
 See [the Persian quick guide](docs/USER_GUIDE.fa.md) for everyday use and backups.
+
+## Related projects
+
+If this project is useful to you, consider starring it on GitHub, sharing it with someone who would benefit, or sending constructive feedback via [Issues](https://github.com/mohammadrezasmz2/pomodoro-hover-timer/issues).
+
+- [vinyl-tray-player](https://github.com/mohammadrezasmz2/vinyl-tray-player) — Local Windows music player with a turntable-style interface.
+- [QR-Clip](https://github.com/mohammadrezasmz2/QR-Clip) — Offline QR text transfer for quick notes and links.
+
+[Browse all projects](https://github.com/mohammadrezasmz2?tab=repositories)
