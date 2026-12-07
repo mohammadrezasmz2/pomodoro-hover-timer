@@ -9,6 +9,8 @@ and calendar/statistics views.
 
 ## Download for Windows
 
+[![Download Pomodoro Timing for Windows x64](https://img.shields.io/badge/Download-Windows%20x64-2ea44f?style=for-the-badge)](https://github.com/mohammadrezasmz2/pomodoro-hover-timer/releases/download/v1.7.4/Pomodoro-Timing-1.7.4-Windows-x64.zip)
+
 **[Download v1.7.4 — Windows x64](https://github.com/mohammadrezasmz2/pomodoro-hover-timer/releases/download/v1.7.4/Pomodoro-Timing-1.7.4-Windows-x64.zip)**
 
 [Release notes](https://github.com/mohammadrezasmz2/pomodoro-hover-timer/releases/tag/v1.7.4) · [SHA-256 checksum](https://github.com/mohammadrezasmz2/pomodoro-hover-timer/releases/download/v1.7.4/Pomodoro-Timing-1.7.4-Windows-x64.zip.sha256)
